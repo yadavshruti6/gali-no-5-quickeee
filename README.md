@@ -5,7 +5,7 @@ Software Development Intern assignment. Fifteen snacks, a bag, coupons, a
 full checkout with four payment methods, and a receipt. There's no backend:
 the catalogue is local data and every payment is mocked.
 
-**Live site:** _(add the GitHub Pages link here once Pages is switched on)_
+**Live site:** https://yadavshruti6.github.io/gali-no-5-quickeee/
 
 ## Running it
 
@@ -85,10 +85,9 @@ A few rules worth knowing:
 - **Cash on delivery:** add two office pantry crates to cross ₹5,000 and
   watch the option explain why it's unavailable.
 
-## Screenshots and demo
+## Demo
 
-`screenshots/` has all five screens at desktop and mobile widths, plus the
-card form. `demo-gali-no-5.mp4` walks the whole flow in just under a minute.
+`demo-gali-no-5.mp4` walks the whole flow in just under a minute.
 
 ## A note on AI
 
